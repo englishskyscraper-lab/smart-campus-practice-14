@@ -71,7 +71,7 @@ export function checkAvailability({
       isAvailable: false,
       decision: "unavailable",
       reasonCategory: "too-long",
-      reason: `The booking is ${end - start} minutes long, which exceeds the 120-minute maximum. Please shorten your time slot.`,
+      reason: `Your requested booking is {N} minutes. The maximum allowed duration is 120 minutes. Please choose a shorter time slot.`,
     };
   }
 
