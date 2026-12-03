@@ -46,7 +46,7 @@ describe("acceptance criteria contract", () => {
     const tooLong = checkAvailability({ ...base, start: 700, end: 821 });
     expect(tooLong.isAvailable).toBe(false);
     expect(tooLong.reasonCategory).toBe("too-long");
-    expect(tooLong.reason).toMatch(/120-minute maximum/i);
+    expect(tooLong.reason).toMatch(/maximum allowed duration is 120 minutes/i);
 
     const exactly120 = checkAvailability({ ...base, start: 700, end: 820 });
     expect(exactly120.isAvailable).toBe(true);
